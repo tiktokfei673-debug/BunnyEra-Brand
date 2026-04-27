@@ -1,0 +1,92 @@
+{
+  "ip_name": "MOMO",
+  "ip_type": "Primary Character",
+  "version": "1.0.0",
+  "created_by": "BunnyEra",
+  "description": "MOMO is the primary character IP of BunnyEra — a soft, glossy, 3D white bunny with a pink bow and heart-shaped highlights in the eyes. MOMO represents warmth, companionship, and emotional connection.",
+  
+  "visual_style": {
+    "render_type": "3D glossy",
+    "color_palette": {
+      "primary": "#FFFFFF",
+      "accent_pink": "#FFB7D5",
+      "blush": "#FF9EB5",
+      "eye_black": "#000000"
+    },
+    "shape_language": "round, soft, non-angular",
+    "signature_elements": [
+      "pink bow",
+      "heart-shaped eye highlights",
+      "pink blush",
+      "holding a heart"
+    ]
+  },
+
+  "personality": {
+    "core_traits": [
+      "gentle",
+      "shy",
+      "warm",
+      "affectionate",
+      "comforting"
+    ],
+    "symbolism": [
+      "love",
+      "companionship",
+      "healing",
+      "emotional warmth"
+    ]
+  },
+
+  "folders": {
+    "base": "base/",
+    "expressions": "expressions/",
+    "poses": "poses/",
+    "outfits": "outfits/",
+    "story": "story/",
+    "usage": "usage/"
+  },
+
+  "expression_set": [
+    "happy",
+    "sad",
+    "angry",
+    "shy",
+    "excited",
+    "neutral"
+  ],
+
+  "pose_set": [
+    "standing",
+    "sitting",
+    "waving",
+    "holding-heart",
+    "jumping"
+  ],
+
+  "outfit_set": [
+    "default",
+    "casual",
+    "tech",
+    "festival"
+  ],
+
+  "story_files": {
+    "origin": "story/origin.md",
+    "personality": "story/personality.md",
+    "relationships": "story/relationships.md",
+    "timeline": "story/timeline.md"
+  },
+
+  "usage_rules": {
+    "brand_usage": "usage/brand-usage.md",
+    "do_and_dont": "usage/do-and-dont.md",
+    "licensing": "usage/licensing.md"
+  },
+
+  "copyright": {
+    "owner": "BunnyEra LLC",
+    "year": 2025,
+    "rights": "All rights reserved."
+  }
+}
